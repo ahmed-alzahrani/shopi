@@ -1,0 +1,18 @@
+[project]
+name = "stockroom"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "dbt-duckdb>=1.10.0",
+    "duckdb>=1.4.4",
+    "kaggle>=1.7.4.5",
+    "ollama>=0.6.1",
+    "pandas>=2.3.3",
+    "pinecone>=7.3.0",
+    "psycopg2-binary>=2.9.11",
+    "python-dotenv>=1.2.1",
+    "python-slugify>=8.0.4",
+    "sentence-transformers>=5.1.2",
+]
