@@ -1,0 +1,8 @@
+AGENTS.md
+.env
+
+# stockroom
+stockroom/raw/
+stockroom/.venv/
+stockroom/__pycache__/
+stockroom/**/*.pyc

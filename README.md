@@ -1,0 +1,1 @@
+A personalized Shopping Agent built to interact with shops via UCP
